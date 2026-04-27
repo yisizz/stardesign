@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large files (PDF >100MB exceeds GitHub limit)
+*.pdf
+
+# Temp files
+test_output.txt
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
